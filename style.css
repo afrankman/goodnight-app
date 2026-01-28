@@ -1,0 +1,66 @@
+body {
+  background: linear-gradient(#fde2e4, #fadadd);
+  font-family: "Trebuchet MS", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  background: #fff7f8;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+#saying {
+  font-size: 18px;
+  margin: 20px 0;
+  min-height: 60px;
+  transition: opacity .8s ease;
+}
+
+button {
+  background: #ff8fab;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff6f91;
+}
+
+.footer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: gray;
+}
+
+.particle {
+  position: fixed;
+  font-size: 20px;
+  pointer-events: none;
+  animation: floatUp 1s ease-out forwards;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-80px) scale(1.5);
+    opacity: 0;
+  }
+}
+
